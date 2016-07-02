@@ -19,3 +19,4 @@ Create a database in SQL Server that allows to persist resource data and generat
 ### Front-end requirements
 Create a GUI interface that allows user to manage resource data for projects. It will be a simple interface that allows the managers to allocate resources to various projects (current or future) / bench.
 
+There will be a separate page that displays the report data fetched from SQL.
